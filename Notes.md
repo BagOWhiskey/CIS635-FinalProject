@@ -28,6 +28,8 @@ EPSG:4326 is the WGS 84 geographic coordinate system used for latitude/longitude
     a. Risk 1 are inspected twice per year
     b. Risk 2 are inspected once per year
     c. Risk 3 are inspected every other year
+2. MED_RENT
+    median rent of a neighborhood
 
 
 ## Amusements
